@@ -1,0 +1,13 @@
+{
+    "HomePageUrl": "https://www.trafikverket.se/",
+    "CookiesSelector":"button",
+    "CookiesName":"Godkänn nödvändiga",
+    "VäljLänSelector": "#countyToggleBtnHeader",
+    "SthlmSelector": "radio",
+    "sthlmText":"Stockholm",
+    "searchSelector":"#search",
+    "searchText":"Järfälla",
+    "searchpartialText":" teoriprov, körprov bil, taxi"
+
+
+}
